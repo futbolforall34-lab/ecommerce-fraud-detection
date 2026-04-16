@@ -1,0 +1,2 @@
+auc_roc,opt_threshold,opt_recall,opt_precision,total_fraud_amt,fraud_rate_global,cost_fn_ratio,cost_fp_ratio
+0.8930665740546955,0.08919191919191918,0.5657364090982416,0.3914499386092198,3083844.8600000003,0.03499000914417313,1.0,0.1
